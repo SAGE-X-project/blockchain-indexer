@@ -1,6 +1,6 @@
 # Multi-stage build for blockchain indexer
 # Stage 1: Build
-FROM golang:1.26.11-alpine@sha256:ae52b5bc6ed045a9ed26ab03dc19327a802a9cc9aa8b27ed57f5c6b60579b0bb AS builder
+FROM golang:1.27.5-alpine@sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa AS builder
 
 # Install build dependencies
 RUN apk add --no-cache git make gcc musl-dev
